@@ -1,0 +1,1 @@
+# lotka-pod-blokiem
